@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Math + You ❤️</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      height: 100vh;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.08);
+      padding: 40px;
+      border-radius: 20px;
+      backdrop-filter: blur(10px);
+      max-width: 380px;
+      width: 90%;
+      box-shadow: 0 0 25px rgba(0,0,0,0.3);
+    }
+
+    h1 {
+      font-size: 26px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 17px;
+      line-height: 1.6;
+    }
+
+    .formula {
+      font-size: 18px;
+      margin: 15px 0;
+      color: #00ffd5;
+    }
+
+    button {
+      margin: 15px 10px 0;
+      padding: 12px 25px;
+      font-size: 16px;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .yes {
+      background: #00ff9d;
+      color: #000;
+    }
+
+    .no {
+      background: #ff4d6d;
+      color: white;
+      position: relative;
+    }
+
+    button:hover {
+      transform: scale(1.08);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>Hey 👀</h1>
+    <p>
+      If love were a function,<br>
+      then my happiness → <b>depends on you.</b>
+    </p>
+
+    <div class="formula">
+      lim (x → you) me = ∞ ❤️
+    </div>
+
+    <p>
+      You are the solution to<br>
+      every complicated equation of my life.
+    </p>
+
+    <h1>Will you be my constant? 🥺</h1>
+
+    <button class="yes" onclick="yes()">Yes 💖</button>
+    <button class="no" onmouseover="move(this)">No 🙈</button>
+  </div>
+
+  <script>
+    function yes() {
+      document.body.innerHTML = `
+      <div style="text-align:center;color:white;">
+        <h1>Math + You = Perfect ❤️</h1>
+        <p style="font-size:20px">Best solution I ever found 😭✨</p>
+        <div style="font-size:22px;margin-top:15px;color:#00ffd5;">
+          Our bond → ∞
+        </div>
+      </div>`;
+    }
+
+    function move(btn) {
+      btn.style.position = "absolute";
+      btn.style.left = Math.random() * 80 + "vw";
+      btn.style.top = Math.random() * 80 + "vh";
+    }
+  </script>
+
+</body>
+</html>
